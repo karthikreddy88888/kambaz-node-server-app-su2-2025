@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Kambaz">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Kambaz.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
